@@ -1,0 +1,92 @@
+body{
+    background-color:white;
+    margin: 0;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+}
+.youtubelogo{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.search input{
+    width:400px;
+    padding:8px;
+    border-radius:20px 0 0 20px;
+    border:1px solid #333;
+    background:white;
+    color:rgb(9, 9, 9);
+}
+
+.search button{
+    padding:8px 15px;
+    border-radius:0 20px 20px 0;
+    border:1px solid #d6d0d0;
+    background:white;
+    color:grey;
+}
+
+.icons{
+    display:flex;
+    gap:20px;
+}
+.bigboite{
+    background-color:white ;
+    display: flex;
+}
+.navside{
+    width: 200px;
+    height: 100vh;
+    color: #111111;
+    background-color: rgb(247, 246, 246);
+    
+}
+.sideicon{
+    gap: 20x;
+    display: flex;
+    padding:20px;
+    cursor:pointer;
+}
+.sideicon  :hover{
+    background-color: #c12323;
+    
+}
+.firstslide{
+    display: flex;
+    justify-content: space-between;
+    gap: 7px;
+}
+.secondslide{
+    display: flex;
+    justify-content: space-between;
+    gap: 7px;
+    margin-top: 10px;
+}
+.categorie{
+    display: flex;
+    gap:20px ;
+    margin-bottom:20px ;
+}
+.categories button{
+    padding:8px 15px;
+    border:none;
+    border-radius:20px;
+    background:#272727;
+    color:white;
+    cursor:pointer;
+}
+
+.categories button:hover{
+    background:white;
+    color:black;
+    
+}
+.video{
+
+    justify-content: space-between;
+    border: 1px solid ;
+    border-radius: 4px grey;
+    
+}
